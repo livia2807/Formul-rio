@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+}
+
+.imagem{
+    background-color: #062d3e;
+    width: 50vw;
+}
+
+.img1{
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 131px;
+}
+.login{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50vw;
+}
+.login form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.username{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.password{
+    width: 100%;
+}
+
+.remember_me{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.meRemember{
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.esqueceu{
+    display: flex;
+    font-size: 17px;
+    color: #1e57ff;
+}
+
+.entrar input{
+    background-color: #1e57ff;
+    border: none;
+    width: 100%;
+}
+
+.cadastro{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nao_tem{
+    font-size: 17px;
+    list-style: none;
+    color: #000000;
+}
+
+.inscrever{
+    display: flex;
+    font-size: 17px;
+    color:blue;
+    list-style: none;
+}
+
+.text{
+    font-size: 17px;
+    font-weight: bold;
+    margin: -5px;
+}
+
+input{
+    padding-block: 10px;
+    padding-inline: 10px;
+    border-radius: 5px;
+    border: 2px #e7e7e7 solid;
+}
+
+.entrar input{
+    color: #ffffff;
+}
